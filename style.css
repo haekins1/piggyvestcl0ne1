@@ -1,0 +1,182 @@
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    src: url("fonts/plus-jakarta-sans.ttf") format("truetype");
+    font-weight: 200 800;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    line-height: 1.55;
+    color: #122231;
+    background: #f2f7f8;
+}
+.container { width: 92%; max-width: 1240px; margin: auto; }
+h1, h2, h3, p { margin: 0; }
+h1, h2 { font-weight: 800; line-height: 1.06; letter-spacing: -0.05em; }
+h2 { font-size: 46px; }
+h3 { line-height: 1.25; }
+p { margin-top: 12px; }
+img { max-width: 100%; }
+button { font: inherit; font-size: 14px; font-weight: 600; color: white; background: #192bce; padding: 13px 18px; border: 0; border-radius: 10px; }
+
+header { background: #f2f7f8; position: sticky; top: 0; z-index: 5; }
+.navbar, nav, .download, .download button { display: flex; align-items: center; }
+.navbar { min-height: 84px; gap: 44px; }
+.logo { width: 178px; }
+nav { flex: 1; gap: 22px; font-size: 15px; font-weight: 600; }
+.create { margin-left: auto; background: #122231; }
+.sign-in { color: #122231; border: 1px solid #122231; background: transparent; }
+.menu-button { display: none; }
+.download { gap: 10px; flex-wrap: wrap; }
+.download button { gap: 7px; }
+.download img { width: 18px; height: 21px; }
+.android { background: white; color: #122231; }
+
+/* Hero */
+.hero { padding-top: 96px; }
+.intro { display: flex; align-items: center; justify-content: space-between; gap: 5%; }
+h1 { max-width: 735px; font-size: 62px; }
+.rose { width: 45px; vertical-align: baseline; animation: rotate-rose 12s linear infinite; }
+@keyframes rotate-rose {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+.intro-text { width: 33%; max-width: 402px; flex-shrink: 0; }
+.intro-text p { margin: 0 0 18px; }
+.hero-picture { position: relative; margin-top: 68px; }
+.people { display: block; width: 100%; border-radius: 22px; }
+.floating { position: absolute; width: 33%; max-width: 408px; pointer-events: none; }
+.first { top: 36%; left: -4%; }
+.second { bottom: -3%; left: 41%; }
+.third { top: 24%; right: -4%; }
+
+.security { display: flex; align-items: center; gap: 25px; padding: 94px 0; }
+.padlock { width: 78px; position: relative; flex-shrink: 0; }
+.lock-flower { display: block; width: 100%; }
+.lock { position: absolute; width: 30%; left: 35%; top: 30%; }
+.security h2 { font-size: 26px; }
+.security p { max-width: 610px; font-size: 15px; }
+.security-link { margin-left: auto; padding: 10px 16px; background: white; border-radius: 30px; font-size: 14px; }
+
+/* Savings plans */
+.savings { background: white; padding: 76px 0; border-radius: 35px; position: relative; }
+.label { font-size: 14px; color: #2266bb; margin: 0 0 15px; }
+.subtitle { margin-bottom: 42px; }
+.cards, .investment-cards, .reviews { display: flex; flex-wrap: wrap; gap: 24px; }
+.plan, .investment-card, .review { width: calc((100% - 48px) / 3); }
+.plan { height: 435px; position: relative; padding: 27px; border-radius: 18px; background: #f2f7f8; overflow: hidden; }
+.plan.piggybank { background: #e3f8fb; }
+.plan.rent { background: #fff1df; }
+.icon { width: 32px; height: 32px; }
+.plan h3 { font-size: 21px; margin-top: 12px; }
+.plan p, .investment-card p, .review p { font-size: 14px; }
+.learn { display: inline-block; margin-top: 10px; color: #52687a; font-size: 14px; }
+.screen { display: block; width: 74%; position: absolute; left: 13%; top: 52%; }
+.clouds { width: 100%; position: absolute; left: 0; bottom: 0; }
+.rates { text-align: center; margin-top: 42px; }
+
+/* Investments and saver story */
+.investments, .openhouse, .app-download, footer { background: #080f20; color: white; }
+.investments { padding: 95px 0 175px; }
+.investment-label { display: inline-block; color: #7014b8; background: #f6c9ff; padding: 4px 16px; border-radius: 20px; font-size: 14px; }
+.investments h2 { margin-top: 18px; font-size: 52px; }
+.investment-cards { margin-top: 42px; }
+.investment-picture { height: 310px; display: flex; justify-content: center; align-items: center; border-radius: 18px; overflow: hidden; }
+.purple { background: #7913e5; flex-direction: column; gap: 8px; }
+.purple img { width: 67%; max-height: 29%; object-fit: contain; }
+.mint { background: #d5fff1; }
+.mint img { width: 100%; height: 100%; object-fit: cover; }
+.yellow { background: #ffc049; align-items: flex-start; padding-top: 30px; }
+.yellow img { width: 76%; }
+.investment-card h3 { margin-top: 18px; font-size: 19px; }
+.investment-card p { color: #d7dce4; }
+.saver {
+    text-align: center;
+    padding-bottom: 80px;
+    background: url("images/saver-flower.svg") left 20% / 17% no-repeat, url("images/saver-bow.svg") right 30% / 16% no-repeat;
+}
+.video-still { width: 78%; max-width: 900px; margin: -100px auto 38px; position: relative; background: #101c30; border: 5px solid white; border-radius: 18px; overflow: hidden; }
+.video-still img { display: block; width: 100%; height: 420px; padding: 20px; object-fit: contain; }
+.saver p { max-width: 610px; margin: 15px auto 0; }
+
+.openhouse { padding: 85px 0; }
+.openhouse-box { display: flex; align-items: center; gap: 7%; padding: 32px; color: #122231; background: white; border-radius: 22px; }
+.openhouse-box > img { width: 46%; }
+.openhouse-title { display: block; width: 400px; }
+.openhouse-box button { margin-top: 18px; }
+.community { padding: 82px 0 56px; }
+.community h2 { max-width: 670px; }
+.reviews { margin-top: 40px; justify-content: center; }
+.review { padding: 26px; background: white; border-radius: 16px; }
+.review img { width: 44px; height: 44px; border-radius: 50%; }
+.review strong { display: block; margin-top: 16px; font-size: 14px; }
+.featured { text-align: center; padding: 28px 0 62px; }
+.featured h2 { font-size: 20px; }
+.brands { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 24px; margin: 20px auto 0; }
+.brands img { width: 100px; }
+
+.app-download { position: relative; text-align: center; padding: 70px 0; overflow: hidden; }
+.app-icon { width: 78px; border-radius: 18px; }
+.app-download h2 { margin: 16px auto 20px; }
+.app-download .download { justify-content: center; }
+.decoration { position: absolute; top: 10%; width: 24%; }
+.left-decoration { left: -4%; }
+.right-decoration { right: -4%; }
+footer { padding: 45px 0; border-top: 1px solid #273449; font-size: 13px; }
+.footer-columns { display: flex; justify-content: space-between; gap: 18px; }
+.footer-columns h3 { font-size: 15px; margin-bottom: 12px; }
+.footer-columns span { display: block; color: #d2d8e1; margin-bottom: 6px; }
+.footer-brand { width: 200px; }
+.compliance { width: 76px; margin-top: 18px; }
+.contact { text-align: right; padding: 25px 0; }
+.footer-bottom { border-top: 1px solid #273449; padding-top: 15px; color: #c6d0de; }
+
+/* Tablet and phone */
+@media (max-width: 900px) {
+    .navbar { min-height: 68px; justify-content: space-between; }
+    .menu-button { display: block; background: transparent; color: #122231; font-size: 28px; padding: 3px 8px; }
+    nav { display: none; position: absolute; left: 0; right: 0; top: 100%; padding: 20px 4%; background: white; }
+    nav.open { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+    .create, .security-link { margin-left: 0; }
+    .hero { padding-top: 60px; }
+    .intro { flex-direction: column; text-align: center; }
+    h1 { max-width: 600px; font-size: 54px; }
+    .intro-text { width: 100%; margin-top: 24px; }
+    .intro .download { justify-content: center; }
+    .hero-picture { margin-top: 46px; }
+    .security { flex-wrap: wrap; padding: 60px 0; }
+    .security p { max-width: 480px; }
+    .plan, .review { width: calc((100% - 24px) / 2); }
+    .investment-cards { gap: 12px; }
+    .investment-card { width: calc((100% - 24px) / 3); }
+    .investment-picture { height: 220px; }
+    .footer-columns { flex-wrap: wrap; }
+}
+@media (max-width: 600px) {
+    .logo { width: 150px; }
+    h1 { font-size: 40px; max-width: 380px; }
+    .rose { width: 31px; }
+    h2, .investments h2 { font-size: 34px; }
+    .intro-text { font-size: 15px; }
+    .people { border-radius: 14px; }
+    .security { align-items: flex-start; flex-direction: column; gap: 16px; }
+    .savings, .community, .openhouse { padding: 55px 0; }
+    .plan, .investment-card, .review { width: 100%; }
+    .plan { height: 405px; }
+    .screen { top: 56%; }
+    .investments { padding: 60px 0 105px; }
+    .investment-picture { height: 260px; }
+    .investment-cards { gap: 28px; }
+    .video-still { width: 96%; margin-top: -55px; }
+    .video-stil img { height: 230px; padding: 12px; }
+    .saver { padding-bottom: 50px; }
+    .openhouse-box { flex-direction: column; align-items: flex-start; gap: 22px; padding: 20px; }
+    .openhouse-box > img { width: 100%; }
+    .brands { gap: 18px; }
+    .brands img { width: 78px; }
+    .decoration { display: none; }
+    .footer-columns > div { width: 45%; }
+    .footer-columns .footer-brand { width: 100%; }
+    .contact { text-align: left; }
+}
